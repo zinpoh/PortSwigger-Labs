@@ -18,7 +18,7 @@ Bienvenido a mi repositorio de entrenamiento en seguridad web. Aquí documento m
 | **SQL Injection** | SQL injection UNION attack, determining the number of columns returned by the query | Practicante | [Ver Reporte](./SQL-Injection/sql-injection-UNION-ATT4CK-number-columns) |
 | **SQL Injection** | SQL injection UNION attack, finding a comun containing text | Practicante | [Ver Reporte](./SQL-Injection/sql-injection-UNION-attack-finding-column-contain-text) |
 | **SQL Injection** | SQL injection UNION attack, retrieving data from other tables | Practicante | [Ver Reporte](./SQL-Injection/SQL-injection-UNION-attack-retrieving-data-from-other-tables) |
-| **SQL Injection** | SQL injection UNION attack, retrieving multiple values in a single column | Practicante | [Ver Reporte](./sql-injection-UNION-attack-retrieving-multiple-values-single-column) |
+| **SQL Injection** | SQL injection UNION attack, retrieving multiple values in a single column | Practicante | [Ver Reporte](./SQL-Injection/sql-injection-UNION-attack-retrieving-multiple-values-single-column) |
 | **Authentication** | *Próximamente* | - | - |
 
 ## 🛠️ Herramientas Utilizadas
