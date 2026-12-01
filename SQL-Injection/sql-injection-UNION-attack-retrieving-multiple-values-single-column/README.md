@@ -10,17 +10,16 @@ La particularidad de este escenario es que, aunque la consulta original devuelve
 - **Parámetro afectado:** `category` (GET)
 - **Impacto:** Exfiltración de credenciales de la tabla `users` y toma de control de la cuenta `administrator`.
 ## II. Tabla de códigos de Referencia
- 
-> Códigos de referencia de los estándares/metodologías aplicados en esta PoC (según corresponde al tipo de vulnerabilidad).
- 
-| Marco / Estándar | Código de referencia |
-|------------------|----------------------|
-| OWASP WSTG | WSTG-INPV-05 (Testing for SQL Injection) |
-| MITRE ATT&CK | T1190 (Exploit Public-Facing Application) |
-| PCI DSS v4.0 | Req. 6.2.4 / 6.3 (Software seguro) |
-| PTES | Exploitation |
-| OWASP Top 10 | A03:2021 — Injection |
- 
+
+| Marco de Referencia | Código / Identificador | Descripción |
+|---------------------|------------------------|-------------|
+| **CWE** | CWE-89 | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') |
+| **MITRE ATT&CK** | T1190 | Exploit Public-Facing Application (Initial Access) |
+| **NIST SP 800-53** | SI-10 | Information Input Validation |
+| **OWASP Top 10** | A03:2021-Injection | Categoría principal de vulnerabilidades de inyección, enfocada en la extracción indebida de datos de tablas cruzadas mediante consultas `UNION`. |
+| **OWASP WSTG** | WSTG-INPV-05 | Testing for SQL Injection |
+| **SANS IR** | Identificación / Detección | Fase del SANS Incident Handlers Handbook orientada al análisis de respuestas anómalas y payloads inyectados con queries reflectivas para la exfiltración de tablas de sistema (`users`). |
+
 ## III. Detección y explotación paso a paso
  
 ### Paso 1. Determinar el número de columnas de la consulta
