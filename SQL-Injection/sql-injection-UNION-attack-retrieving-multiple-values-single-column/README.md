@@ -13,8 +13,6 @@ La particularidad de este escenario es que, aunque la consulta original devuelve
  
 > Códigos de referencia de los estándares/metodologías aplicados en esta PoC (según corresponde al tipo de vulnerabilidad).
  
-![Tabla de códigos de referencia](img/tabla-codigos-referencia.png)
- 
 | Marco / Estándar | Código de referencia |
 |------------------|----------------------|
 | OWASP WSTG | WSTG-INPV-05 (Testing for SQL Injection) |
