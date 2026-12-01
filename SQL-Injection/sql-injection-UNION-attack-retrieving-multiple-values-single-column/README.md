@@ -32,7 +32,7 @@ La particularidad de este escenario es que, aunque la consulta original devuelve
 '+ORDER+BY+2--
 '+ORDER+BY+3--      -- Error: la consulta usa 2 columnas
 ```
-![Verificación de error](./img/error)
+![Verificación de error](./img/error.jpg)
  
 3. Confirmar el número con `UNION SELECT`:
 ```sql
